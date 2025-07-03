@@ -52,8 +52,8 @@
     "diff": "4.0.2",
     "glob": "7.1.7",
     "json-rpc2": "2.0.0",
-    "moment": "2.29.2",
-    "semver": "7.3.4",
+    "moment": "2.29.4",
+    "semver": "7.7.2",
     "tree-kill": "file:third_party/tree-kill",
     "vscode-debugadapter": "1.45.0",
     "vscode-debugadapter-testsupport": "1.45.0",
@@ -74,17 +74,17 @@
     "@types/vscode": "1.67.0",
     "@vscode/test-electron": "2.0.2",
     "adm-zip": "0.4.16",
-    "esbuild": "0.12.21",
+    "esbuild": "0.25.0",
     "fs-extra": "9.1.0",
     "get-port": "5.1.1",
-    "gts": "3.1.0",
-    "mocha": "9.2.0",
+    "gts": "3.1.1",
+    "mocha": "11.7.1",
     "prettier": "2.2.1",
     "sinon": "9.2.4",
     "ts-loader": "7.0.5",
     "tslint": "6.1.3",
     "typescript": "4.6.4",
-    "yarn": "1.22.10"
+    "yarn": "1.22.13"
   },
   "engines": {
     "vscode": "^1.67.0"
